@@ -32,7 +32,7 @@ Linux: see the [kind install docs](https://kind.sigs.k8s.io/docs/user/quick-star
 Then clone the repo and set `REPO_ROOT` so the `cd` lines below resolve:
 
 ```bash
-git clone https://github.com/CoderCo-Learning/eks-accelerator-series.git
+git clone https://github.com/codercohq/eks-accelerator-series.git
 cd eks-accelerator-series && REPO_ROOT=$(pwd)
 ```
 

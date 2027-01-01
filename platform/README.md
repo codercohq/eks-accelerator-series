@@ -1,10 +1,10 @@
 # Platform Snapshot
 
-A snapshot of the application code from the [EKS v2 project repo](https://github.com/CoderCo-Learning/eks-v2) so the series is self contained.
+A snapshot of the application code from the [EKS v2 project repo](https://github.com/codercohq/eks-v2) so the series is self contained.
 
 This is what you are building the infrastructure around. Read the Go source, run it locally, then move on to the next session.
 
-> This is a snapshot, not the source of truth. The source of truth lives in `CoderCo-Learning/eks-v2`. Submit against that repo when you grade.
+> This is a snapshot, not the source of truth. The source of truth lives in `codercohq/eks-v2`. Submit against that repo when you grade.
 
 ## Run locally
 

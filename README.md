@@ -1,6 +1,6 @@
 # EKS Accelerator Series
 
-The sequel to the [ECS Accelerator Series](https://github.com/CoderCo-Learning/ecs-accelerator-series). Built to help CoderCo students through the EKS v2 project.
+The sequel to the [ECS Accelerator Series](https://github.com/codercohq/ecs-accelerator-series). Built to help CoderCo students through the EKS v2 project.
 
 Each session is a single topic deep dive. The brief for the project is in [project.md](project.md).
 
@@ -20,7 +20,7 @@ Each session is a single topic deep dive. The brief for the project is in [proje
 
 ## Platform snapshot
 
-A snapshot of the EKS v2 application code lives in [`platform/`](platform/README.md) so the series is self contained. Run it locally with `docker compose` before showing up to a session. The upstream source of truth is [CoderCo-Learning/eks-v2](https://github.com/CoderCo-Learning/eks-v2).
+A snapshot of the EKS v2 application code lives in [`platform/`](platform/README.md) so the series is self contained. Run it locally with `docker compose` before showing up to a session. The upstream source of truth is [codercohq/eks-v2](https://github.com/codercohq/eks-v2).
 
 ## How to use this repo
 
